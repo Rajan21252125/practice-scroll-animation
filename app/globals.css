@@ -1,0 +1,36 @@
+@tailwind base;
+/* Trigger HMR */
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base Colors */
+    --background: 26 15 10;
+    /* #1A0F0A */
+    --foreground: 243 231 214;
+    /* #F3E7D6 */
+
+    /* Artifact Theme */
+    --artifact-bg-primary: 43 26 18;
+    /* #2B1A12 */
+    --artifact-bg-secondary: 58 36 27;
+    /* #3A241B */
+    --artifact-border: 92 64 50;
+    /* #5C4032 */
+    --artifact-text-primary: 243 231 214;
+    /* #F3E7D6 */
+    --artifact-text-secondary: 203 184 163;
+    /* #CBB8A3 */
+    --artifact-accent: 140 106 61;
+    /* #8C6A3D */
+    --artifact-gold: 214 179 106;
+    /* #D6B36A */
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
